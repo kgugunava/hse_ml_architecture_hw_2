@@ -1,0 +1,12 @@
+/build*/
+/_deps/
+/results/*
+!/results/.gitkeep
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+/hw2-source.zip
+/hw2-submission.zip
+/SHA256SUMS
+!/results/smoke/
+!/results/smoke/**

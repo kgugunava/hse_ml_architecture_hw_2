@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" disabled="0" errors="0" time="0.24" timestamp="2026-12-02T19:06:56.696" name="AllTests">
+  <testsuite name="Core" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.227" timestamp="2026-12-02T19:06:56.696">
+    <testcase name="DeviceAndTimer" file="/content/hw2-bcf8yx2i/source/tests/gpu_tests.cpp" line="31" status="run" result="completed" time="0.227" timestamp="2026-12-02T19:06:56.696" classname="Core" />
+  </testsuite>
+  <testsuite name="GPU/1" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.012" timestamp="2026-12-02T19:06:56.924">
+    <testcase name="ArithmeticAtBlockBoundaries" type_param="float" file="/content/hw2-bcf8yx2i/source/tests/gpu_tests.cpp" line="55" status="run" result="completed" time="0.012" timestamp="2026-12-02T19:06:56.924" classname="GPU/1" />
+  </testsuite>
+</testsuites>

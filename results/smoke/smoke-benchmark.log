@@ -1,0 +1,21 @@
+2026-12-02T19:06:57+00:00
+Running /content/hw2-bcf8yx2i/build/hw_gpu_bench
+Run on (2 X 2000.16 MHz CPU s)
+CPU Caches:
+  L1 Data 32 KiB (x1)
+  L1 Instruction 32 KiB (x1)
+  L2 Unified 1024 KiB (x1)
+  L3 Unified 39424 KiB (x1)
+Load Average: 2.10, 1.08, 0.52
+allocation_policy: GPU and host output buffers preallocated in both modes
+cuda_runtime: 13000
+driver: 13000
+gpu: Tesla T4
+seed: 42
+***WARNING*** ASLR is enabled, the results may have unreproducible noise in them.
+-------------------------------------------------------------------------------------------------
+Benchmark                                       Time             CPU   Iterations UserCounters...
+-------------------------------------------------------------------------------------------------
+add/f32/kernel/N:64/B:128/manual_time        6394 ns        14816 ns         2070 bytes_per_second=114.546Mi/s items_per_second=10.0092M/s
+sum/f32/kernel/N:64/B:128/manual_time       10995 ns        19434 ns         1214 bytes_per_second=22.5515Mi/s items_per_second=5.82078M/s
+silu/f32/kernel/N:64/B:128/manual_time       6539 ns        15053 ns         2123 bytes_per_second=74.6759Mi/s items_per_second=9.78792M/s

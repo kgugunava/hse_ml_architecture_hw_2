@@ -1,0 +1,8 @@
+device=0
+name=Tesla T4
+compute_capability=7.5
+driver_version=13000
+runtime_version=13000
+global_memory_bytes=15637086208
+shared_memory_per_block_bytes=49152
+max_threads_per_block=1024

@@ -1,0 +1,9 @@
+['nvidia-smi']: exit=0, wall_s=0.194
+['nvcc', '--version']: exit=0, wall_s=0.002
+['cmake', '--version']: exit=0, wall_s=0.139
+['c++', '--version']: exit=0, wall_s=0.002
+['cmake', '-S', PosixPath('/content/hw2-bcf8yx2i/source'), '-B', PosixPath('/content/hw2-bcf8yx2i/build'), '-DCMAKE_BUILD_TYPE=Release', '-DCMAKE_CUDA_ARCHITECTURES=native', '-DBUILD_TESTING=ON', '-DHW2_BUILD_BENCHMARKS=ON', '-DHW2_TEST_XML_DIR=/content/hw2-bcf8yx2i/results/gtest', '-DHW2_ALLOW_DOWNLOADS=ON']: exit=0, wall_s=15.773
+['cmake', '--build', PosixPath('/content/hw2-bcf8yx2i/build'), '--parallel', '2']: exit=0, wall_s=64.552
+[PosixPath('/content/hw2-bcf8yx2i/build/hw_gpu_info')]: exit=0, wall_s=0.460
+[PosixPath('/content/hw2-bcf8yx2i/build/hw_gpu_tests'), '--gtest_filter=Core.*:GPU/1.ArithmeticAtBlockBoundaries', '--gtest_output=xml:/content/hw2-bcf8yx2i/results/smoke.xml']: exit=0, wall_s=0.348
+[PosixPath('/content/hw2-bcf8yx2i/build/hw_gpu_bench'), '--benchmark_filter=^(add|sum|silu)/f32/kernel/N:64/B:128', '--benchmark_min_time=0.01s', '--benchmark_min_warmup_time=0.01', '--benchmark_repetitions=1', '--benchmark_out=/content/hw2-bcf8yx2i/results/smoke-benchmark.json', '--benchmark_out_format=json']: exit=0, wall_s=0.577
